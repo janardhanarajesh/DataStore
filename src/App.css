@@ -31,6 +31,7 @@
   box-shadow: 1px 1px 8px black;
   border-radius: 4px;
   margin-top: 80px;
+  background-color: lightgray;
 }
 #up{
   margin-top:30px;
@@ -51,4 +52,7 @@
 
 #copy{
   text-align: center;
+}
+body{
+  background-color: lightslategray;
 }

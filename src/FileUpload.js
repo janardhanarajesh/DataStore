@@ -3,6 +3,7 @@ import {supabase} from "./supabaseClient";
 
 
 const Fileupload=()=>{
+  
 const [file,setFile]=useState(null);
 const Upload=async(e)=>{
 e.preventDefault();
@@ -42,7 +43,8 @@ catch (error)
 const Copy=(e)=>{
   e.preventDefault();
   try{
-      navigator.clipboard.writeText(localStorage.getItem("url"));
+    let val=document.getElementById("copy").value;
+      navigator.clipboard.writeText(val);
       alert("Copied to clipboard!");
   }
   catch(err)
@@ -52,7 +54,7 @@ const Copy=(e)=>{
 
 }
 return(
-<div>
+<div id="mu">
   <center>
   <div id="upload">
 <form>
